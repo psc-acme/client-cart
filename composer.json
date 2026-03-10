@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/client-cart",
+    "description": "Package client-cart for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ClientCart\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.1",
+        "psr/event-dispatcher": "^1.0",
+        "ramsey/uuid": "^4.0",
+        "symfony/finder": "^7.0",
+        "webmozart/assert": "^1.0",
+        "league/flysystem": "^3.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^1.0",
+        "rector/rector": "^1.0",
+        "infection/infection": "^0.27"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
